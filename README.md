@@ -2,6 +2,10 @@
 
 An investigation into what Windows can read from the Xbox Series X|S retail package for Rust Console Edition. The first package examined is version `1.7.12.0`.
 
+**First boot milestone.** Run the original game's startup code locally on Windows, reach its main menu, and verify that the menu responds to input. Version `1.7.12.0` is the first test case. For later releases, record the package version, runtime revision, and observed boot result separately so that each release's compatibility can be checked.
+
+**Runtime check, November 29, 2026.** The Xbox listing offers Series X|S and cloud play. ScarlettX lists retail XVC decryption as unimplemented. XCL takes already-readable game files. I found no verified local Rust Console Edition menu boot using either runtime with a retail XVC as the input. [Xbox listing](https://play.xbox.com/products/9PJVJ4WF031H/rust-console-edition-xs) · [ScarlettX](https://github.com/Freminet/ScarlettX) · [XCL](https://github.com/xcl-dev/xcl)
+
 **Current result.** The package exposes a directory listing with 192 files. The embedded disk was copied byte for byte into a VHDX, and an independent NTFS reader found `Rust.exe` and `Data/Native/GameAssembly.dll` inside it. Their contents remain encrypted. Windows recognized the VHDX. Mounting it in Explorer is still unverified.
 
 [Browse the file tree](reports/1.7.12.0/rust-file-tree.txt) · [Read the experiment log](EXPERIMENTS.md)
