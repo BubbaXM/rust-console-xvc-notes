@@ -57,3 +57,16 @@ An offline registry parser traversed all eight keys in `microsoft_gameconfig.bin
 UnityPy 1.25.4 tested full-length, seekable streams from the read-only VHDX. All 14 candidate bundles and seven candidate serialized asset files returned its generic `ResourceFile` classification. This included `content.bundle`, `maps.bundle`, and `level0`. The detector recognized no bundle or serialized asset header in those streams. Separately, `libDTLS.so` lacked the ELF signature. These checks do not determine why a header is absent. [UnityPy format detector](https://github.com/K0lb3/UnityPy/blob/master/UnityPy/helpers/ImportHelper.py)
 
 Across both passes, ten files passed their respective tests, 164 failed, and 18 still lack a format-specific test. A successful catalog header check establishes its outer structure only. The 18 remaining files comprise ten library resource files, four Unity resource streams, and four input recordings. [Updated per-file results](reports/1.7.12.0/rust-readability.csv)
+
+### 8. Compare the catalog against all 192 file paths
+
+No catalog entry could be assigned to a named file. The scan covered all 679,936 bytes of `Catalog000.bin` and read 17,025,278,939 logical bytes across all 192 listed NTFS streams, including the catalog itself. The catalog's SHA-256 is `0a120d73f8d28292c1e44ea5536a874b57d5f66d6c027f49f172093efff9c3a4`. Its PE subsystem is 17, which Microsoft names `IMAGE_SUBSYSTEM_XBOX_CODE_CATALOG`. [Microsoft SDK subsystem definitions](https://github.com/microsoft/win32metadata/blob/main/generation/WinSDK/RecompiledIdlHeaders/um/winnt.h)
+
+| Comparison | Search scope | Paths with a match |
+| --- | --- | ---: |
+| Literal paths and filenames | Case-insensitive UTF-8, UTF-16LE, and UTF-16BE. Tested both slash styles and paths with and without a leading separator. | 0 |
+| Hashes of paths and filenames | Raw MD5, SHA-1, and SHA-256 digests of those forms, including original, lower, and upper case, with and without a null terminator. Searched the whole catalog at any offset. | 0 |
+| Whole-file hashes | Raw SHA-1 and SHA-256 of every stream as stored in the image. Searched the whole catalog at any offset. | 0 |
+| File-page hashes | SHA-256 of all 4,156,668 file-relative 4 KiB pages, compared to every aligned 32-byte slot in the catalog's PE section. Short final pages were tested both at their true length and zero-padded to 4 KiB. | 0 |
+
+The unnamed PE section contains 21,120 aligned 32-byte slots, of which 20,831 contain at least one nonzero byte. The split into slots was a search assumption. The catalog's record semantics remain unresolved. For encrypted streams such as `Rust.exe`, the content tests covered only the bytes available in the image. A catalog computed from plaintext or a loaded executable would require a different comparison. [Results for every path](reports/1.7.12.0/rust-catalog-matches.csv)
