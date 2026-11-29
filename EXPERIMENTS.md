@@ -47,3 +47,13 @@ On November 29, a read-only NTFS pass opened all 192 paths in the PackageUtil in
 None of the 34 EXE/DLL streams passed the PE header check. The Unity metadata file lacked its expected opening signature, and neither of the two Unity JSON files parsed. All five default settings files under `Data/StreamingAssets/cfg/` failed the text check. This pass recovered no game code or settings values for a rebuild.
 
 The CSV records the logical file length and the test applied to each stream. Header tests used at most the first 128 KiB. Text checks required printable UTF-8 or BOM-marked UTF-16, allowing tabs and line breaks. The three files larger than the text sampling limit are marked `text prefix`. PNG successes required a full pixel decode. [Per-file results](reports/1.7.12.0/rust-readability.csv)
+
+### 7. Inspect the compiled configuration, package catalog, and Unity assets
+
+An offline registry parser traversed all eight keys in `microsoft_gameconfig.bin`, counting the root. The executable entry names `Rust.exe` and specifies `Scarlett`, matching the XML game config. The `PersistentLocalStorage` key sets `SizeMB` to `1024`. That value describes the storage requested by the build. Actual usage and saved files on a console were outside this test.
+
+`Catalog000.bin` has a readable x64 PE header and section table. The header reports zero bytes of code and an entry-point address of zero. Its one section has 675,840 raw bytes and read-only flags. The catalog payload's internal format remains unidentified. [Microsoft PE format reference](https://learn.microsoft.com/en-us/windows/win32/debug/pe-format)
+
+UnityPy 1.25.4 tested full-length, seekable streams from the read-only VHDX. All 14 candidate bundles and seven candidate serialized asset files returned its generic `ResourceFile` classification. This included `content.bundle`, `maps.bundle`, and `level0`. The detector recognized no bundle or serialized asset header in those streams. Separately, `libDTLS.so` lacked the ELF signature. These checks do not determine why a header is absent. [UnityPy format detector](https://github.com/K0lb3/UnityPy/blob/master/UnityPy/helpers/ImportHelper.py)
+
+Across both passes, ten files passed their respective tests, 164 failed, and 18 still lack a format-specific test. A successful catalog header check establishes its outer structure only. The 18 remaining files comprise ten library resource files, four Unity resource streams, and four input recordings. [Updated per-file results](reports/1.7.12.0/rust-readability.csv)

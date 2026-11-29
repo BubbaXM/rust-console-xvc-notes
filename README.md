@@ -26,6 +26,6 @@ The [PackageUtil output](reports/1.7.12.0/rust-packageutil-info.txt) also record
 | [File tree](reports/1.7.12.0/rust-file-tree.txt) | The 192 package paths arranged by directory |
 | [File inventory](reports/1.7.12.0/rust-fileinfo.json) | PackageUtil's file names, installation sizes, and chunk assignments |
 | [Chunk inventory](reports/1.7.12.0/rust-chunkinfo.json) | The two chunks present in this XVC and their sizes |
-| [Readability results](reports/1.7.12.0/rust-readability.csv) | Format checks across all 192 paths, including three readable XML files and five decoded PNGs |
+| [Readability results](reports/1.7.12.0/rust-readability.csv) | Format checks across all 192 paths, including three parsed XML files, five decoded PNGs, a parsed game configuration hive, and a catalog with a readable PE header and section table |
 
 The XVC, VHDX, and game binaries stay outside this repository. The reports can be interpreted using [Microsoft's PackageUtil reference](https://learn.microsoft.com/en-us/xbox/gdk/docs/features/common/packaging/deployment/packageutil).
