@@ -33,3 +33,17 @@ PackageUtil's installation sizes can differ from these logical file lengths. For
 ### 5. Hand the actual executable bytes to the Windows loader
 
 A temporary copy of `Rust.exe` was read from the VHDX and verified byte for byte against its NTFS stream. Calling `CreateProcessW` on that copy returned Win32 error `216` before a process started. The first bytes were still `90 3F`; a readable Windows PE executable normally starts with `4D 5A` (`MZ`). This experiment exercised the encrypted bytes only. Compatibility of a decrypted build and online service behavior remain untested.
+
+### 6. Check which files have readable contents
+
+On November 29, a read-only NTFS pass opened all 192 paths in the PackageUtil inventory. Three complete XML documents parsed and five PNGs decoded to pixels. The remaining entries comprise 142 failed format or text checks and 42 files opened without a content-format test. A failed check establishes only that the bytes did not pass that specific test.
+
+| Readable files | What we verified |
+| --- | --- |
+| `MicrosoftGame.Config` and `appxmanifest.xml` | Both identify package version `1.7.12.0` and name `Rust.exe` as the executable. The game config gives its target device family as `Scarlett`. |
+| `layout_515d428f-bbfb-4336-b045-f18b27c7535f_xs.xml` | The XML has one `Chunk` element and 25 `FileGroup` elements. These are counts within this document. PackageUtil's chunk inventory covers the container. |
+| `SplashScreenImage.png`, `default480x480.png`, `Square150x150Logo.png`, `Square44x44Logo.png`, `StoreLogo.png` | Pillow loaded each image. Dimensions in the same order are 1920×1080, 480×480, 150×150, 44×44, and 100×100. |
+
+None of the 34 EXE/DLL streams passed the PE header check. The Unity metadata file lacked its expected opening signature, and neither of the two Unity JSON files parsed. All five default settings files under `Data/StreamingAssets/cfg/` failed the text check. This pass recovered no game code or settings values for a rebuild.
+
+The CSV records the logical file length and the test applied to each stream. Header tests used at most the first 128 KiB. Text checks required printable UTF-8 or BOM-marked UTF-16, allowing tabs and line breaks. The three files larger than the text sampling limit are marked `text prefix`. PNG successes required a full pixel decode. [Per-file results](reports/1.7.12.0/rust-readability.csv)

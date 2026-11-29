@@ -1,0 +1,193 @@
+path,chunk,logical_bytes,test,result
+microsoft_gameconfig.bin,REG,8192,stream opened,untested
+default480x480.png,REG,227449,PNG pixel decode,match
+MicrosoftGame.Config,REG,1397,XML parse,match
+SplashScreenImage.png,REG,982447,PNG pixel decode,match
+Square150x150Logo.png,REG,27194,PNG pixel decode,match
+Square44x44Logo.png,REG,7121,PNG pixel decode,match
+StoreLogo.png,REG,15894,PNG pixel decode,match
+layout_515d428f-bbfb-4336-b045-f18b27c7535f_xs.xml,REG,3173,XML parse,match
+appxmanifest.xml,REG,2067,XML parse,match
+Catalog000.bin,REG,679936,stream opened,untested
+baselib.dll,1000,84992,PE header,no match
+concrt140.dll,1000,301024,PE header,no match
+GameChat2.dll,1000,1287744,PE header,no match
+libHttpClient.GDK.dll,1000,245288,PE header,no match
+msvcp140.dll,1000,546312,PE header,no match
+msvcp140_1.dll,1000,26088,PE header,no match
+msvcp140_2.dll,1000,270304,PE header,no match
+msvcp140_codecvt_ids.dll,1000,21984,PE header,no match
+Rust.exe,1000,35317760,PE header,no match
+vccorlib140.dll,1000,343008,PE header,no match
+vcruntime140.dll,1000,113632,PE header,no match
+vcruntime140_1.dll,1000,38368,PE header,no match
+XCurl.dll,1000,198208,PE header,no match
+Data/boot.config,1000,366,text,no match
+Data/globalgamemanagers,1000,440468,stream opened,untested
+Data/globalgamemanagers.assets,1000,51135864,stream opened,untested
+Data/globalgamemanagers.assets.resS,1000,17680000,stream opened,untested
+Data/level0,1000,22532,stream opened,untested
+Data/nativePlugins.txt,1000,302,text,no match
+Data/resources.assets,1000,49634648,stream opened,untested
+Data/resources.assets.resS,1000,37916224,stream opened,untested
+Data/resources.resource,1000,317568,stream opened,untested
+Data/RuntimeInitializeOnLoads.json,1000,5172,JSON parse,no match
+Data/ScriptingAssemblies.json,1000,5717,JSON parse,no match
+Data/sharedassets0.assets,1000,516532,stream opened,untested
+Data/sharedassets0.assets.resS,1000,3245312,stream opened,untested
+Data/Native/concrt140.dll,1000,301024,PE header,no match
+Data/Native/GameAssembly.dll,1000,77206528,PE header,no match
+Data/Native/msvcp140.dll,1000,546312,PE header,no match
+Data/Native/msvcp140_1.dll,1000,26088,PE header,no match
+Data/Native/msvcp140_2.dll,1000,270304,PE header,no match
+Data/Native/msvcp140_atomic_wait.dll,1000,39424,PE header,no match
+Data/Native/msvcp140_codecvt_ids.dll,1000,21984,PE header,no match
+Data/Native/vccorlib140.dll,1000,343008,PE header,no match
+Data/Native/vcruntime140.dll,1000,113632,PE header,no match
+Data/Native/vcruntime140_1.dll,1000,38368,PE header,no match
+Data/Native/vcruntime140_threads.dll,1000,29168,PE header,no match
+Data/Native/Data/Metadata/global-metadata.dat,1000,20473020,Unity IL2CPP header,no match
+Data/Native/Data/Resources/mscorlib.dll-resources.dat,1000,337563,stream opened,untested
+Data/Native/Data/Resources/Sentry.System.Buffers.dll-resources.dat,1000,394,stream opened,untested
+Data/Native/Data/Resources/Sentry.System.Collections.Immutable.dll-resources.dat,1000,1636,stream opened,untested
+Data/Native/Data/Resources/Sentry.System.Memory.dll-resources.dat,1000,1811,stream opened,untested
+Data/Native/Data/Resources/Sentry.System.Numerics.Vectors.dll-resources.dat,1000,856,stream opened,untested
+Data/Native/Data/Resources/Sentry.System.Reflection.Metadata.dll-resources.dat,1000,12046,stream opened,untested
+Data/Native/Data/Resources/Sentry.System.Text.Encodings.Web.dll-resources.dat,1000,435,stream opened,untested
+Data/Native/Data/Resources/Sentry.System.Text.Json.dll-resources.dat,1000,22517,stream opened,untested
+Data/Native/Data/Resources/System.Data.dll-resources.dat,1000,93718,stream opened,untested
+Data/Native/Data/Resources/System.Drawing.dll-resources.dat,1000,25453,stream opened,untested
+Data/Plugins/CrossVoice.dll,1000,515584,PE header,no match
+Data/Plugins/D11Logger.dll,1000,134656,PE header,no match
+Data/Plugins/DTLS.dll,1000,2659328,PE header,no match
+Data/Plugins/flzma2.dll,1000,108032,PE header,no match
+Data/Plugins/haptic_audio.dll,1000,46080,PE header,no match
+Data/Plugins/lib_burst_generated.dll,1000,461824,PE header,no match
+Data/Plugins/libDTLS.so,1000,13134600,stream opened,untested
+Data/Plugins/libflif_dec.dll,1000,908800,PE header,no match
+Data/Plugins/PS5AudioSpatializer.dll,1000,101888,PE header,no match
+Data/Plugins/RustNative.dll,1000,321024,PE header,no match
+Data/Plugins/VertexColorGenToolsForFBX.dll,1000,17920,PE header,no match
+Data/Resources/unity default resources,1000,1019876,stream opened,untested
+Data/Resources/unity_builtin_extra,1000,10205680,stream opened,untested
+Data/StreamingAssets/LZ4.txt,1000,1319,text,no match
+Data/StreamingAssets/Protobuf.txt,1000,810,text,no match
+Data/StreamingAssets/SaveIcon.png,1000,16252,PNG header,no match
+Data/StreamingAssets/AdvertVideos/ShippingSkins.mp4,1000,29849128,MP4 ftyp,no match
+Data/StreamingAssets/Bundles/bundles,1000,2108,stream opened,untested
+Data/StreamingAssets/Bundles/bundles.manifest,1000,3196,text,no match
+Data/StreamingAssets/Bundles/uicontent,1000,184913055,stream opened,untested
+Data/StreamingAssets/Bundles/uicontent.manifest,1000,280563,text prefix,no match
+Data/StreamingAssets/Bundles/events/easter,1000,22494751,stream opened,untested
+Data/StreamingAssets/Bundles/events/easter.manifest,1000,22693,text,no match
+Data/StreamingAssets/Bundles/events/halloween,1000,112168205,stream opened,untested
+Data/StreamingAssets/Bundles/events/halloween.manifest,1000,71827,text,no match
+Data/StreamingAssets/Bundles/events/halloweenportal,1000,144607323,stream opened,untested
+Data/StreamingAssets/Bundles/events/halloweenportal.manifest,1000,40330,text,no match
+Data/StreamingAssets/Bundles/events/portals,1000,241150203,stream opened,untested
+Data/StreamingAssets/Bundles/events/portals.manifest,1000,13694,text,no match
+Data/StreamingAssets/Bundles/events/xmas,1000,187625380,stream opened,untested
+Data/StreamingAssets/Bundles/events/xmas.manifest,1000,60060,text,no match
+Data/StreamingAssets/Bundles/events/xmasportal,1000,39991787,stream opened,untested
+Data/StreamingAssets/Bundles/events/xmasportal.manifest,1000,15132,text,no match
+Data/StreamingAssets/Bundles/maps/maps.bundle,1000,41090715,stream opened,untested
+Data/StreamingAssets/Bundles/maps/maps.bundle.manifest,1000,60949,text,no match
+Data/StreamingAssets/Bundles/maps/preview.bundle,1000,21273973,stream opened,untested
+Data/StreamingAssets/Bundles/maps/preview.bundle.manifest,1000,6598,text,no match
+Data/StreamingAssets/Bundles/shared/content.bundle,1000,10128912087,stream opened,untested
+Data/StreamingAssets/Bundles/shared/content.bundle.manifest,1000,665804,text prefix,no match
+Data/StreamingAssets/Bundles/shared/sound.bundle,1000,47370098,stream opened,untested
+Data/StreamingAssets/Bundles/shared/sound.bundle.manifest,1000,15215,text,no match
+Data/StreamingAssets/Bundles/shared/startup.bundle,1000,2895549,stream opened,untested
+Data/StreamingAssets/Bundles/shared/startup.bundle.manifest,1000,4766,text,no match
+Data/StreamingAssets/Bundles/warmup/warmup.bundle,1000,4893346109,stream opened,untested
+Data/StreamingAssets/Bundles/warmup/warmup.bundle.manifest,1000,1360690,text prefix,no match
+Data/StreamingAssets/cfg/audiosettings_default.cfg,1000,431,text,no match
+Data/StreamingAssets/cfg/controlsettings_default.cfg,1000,1401,text,no match
+Data/StreamingAssets/cfg/displaysettings_default.cfg,1000,406,text,no match
+Data/StreamingAssets/cfg/gamesettings_default.cfg,1000,488,text,no match
+Data/StreamingAssets/cfg/graphicsettings_default.cfg,1000,454,text,no match
+Data/StreamingAssets/cfg/ai/animal,1000,1141,text,no match
+Data/StreamingAssets/cfg/ai/animal.bear,1000,1145,text,no match
+Data/StreamingAssets/cfg/ai/animal.polarbear,1000,1151,text,no match
+Data/StreamingAssets/cfg/ai/animal.wolf,1000,1145,text,no match
+Data/StreamingAssets/cfg/ai/bandit.guard,1000,170,text,no match
+Data/StreamingAssets/cfg/ai/gingerbread,1000,629,text,no match
+Data/StreamingAssets/cfg/ai/gingerbread_melee,1000,357,text,no match
+Data/StreamingAssets/cfg/ai/heavy.scientist.oilrig,1000,574,text,no match
+Data/StreamingAssets/cfg/ai/pet.assist,1000,143,text,no match
+Data/StreamingAssets/cfg/ai/pet.combat,1000,173,text,no match
+Data/StreamingAssets/cfg/ai/pet.follow,1000,34,text,no match
+Data/StreamingAssets/cfg/ai/pet.guard,1000,142,text,no match
+Data/StreamingAssets/cfg/ai/pet.idle,1000,32,text,no match
+Data/StreamingAssets/cfg/ai/pet.movetopoint,1000,41,text,no match
+Data/StreamingAssets/cfg/ai/scarecrow,1000,430,text,no match
+Data/StreamingAssets/cfg/ai/scarecrow.dungeon.noroam,1000,403,text,no match
+Data/StreamingAssets/cfg/ai/scientist.bradleyapc,1000,669,text,no match
+Data/StreamingAssets/cfg/ai/scientist.cargoship,1000,682,text,no match
+Data/StreamingAssets/cfg/ai/scientist.cargoship.turret,1000,84,text,no match
+Data/StreamingAssets/cfg/ai/scientist.ch47.gunner,1000,84,text,no match
+Data/StreamingAssets/cfg/ai/scientist.excavator,1000,744,text,no match
+Data/StreamingAssets/cfg/ai/scientist.junkpile,1000,491,text,no match
+Data/StreamingAssets/cfg/ai/scientist.mt,1000,572,text,no match
+Data/StreamingAssets/cfg/ai/scientist.patrol,1000,585,text,no match
+Data/StreamingAssets/cfg/ai/scientist.peacekeeper,1000,406,text,no match
+Data/StreamingAssets/cfg/ai/scientist.roam,1000,627,text,no match
+Data/StreamingAssets/cfg/ai/scientist.spawn.movetovector3,1000,627,text,no match
+Data/StreamingAssets/cfg/ai/scientist.stationary.bradleyapc,1000,141,text,no match
+Data/StreamingAssets/cfg/ai/shark,1000,440,text,no match
+Data/StreamingAssets/cfg/banneditems/tier1.cfg,1000,6568,text,no match
+Data/StreamingAssets/cfg/banneditems/tier2.cfg,1000,6241,text,no match
+Data/StreamingAssets/cfg/banneditems/tier3.cfg,1000,1456,text,no match
+Data/StreamingAssets/cfg/monumentspawns/cargoship_recycler.cfg,1000,1437,text,no match
+Data/StreamingAssets/cfg/monumentspawns/dome_recycler.cfg,1000,280,text,no match
+Data/StreamingAssets/cfg/monumentspawns/fishing_village_large_recycler.cfg,1000,283,text,no match
+Data/StreamingAssets/cfg/monumentspawns/fishing_village_small_recycler.cfg,1000,558,text,no match
+Data/StreamingAssets/cfg/monumentspawns/oilrig_large_recycler.cfg,1000,439,text,no match
+Data/StreamingAssets/cfg/monumentspawns/oilrig_small_recycler.cfg,1000,503,text,no match
+Data/StreamingAssets/cfg/monumentspawns/stables_recycler.cfg,1000,781,text,no match
+Data/StreamingAssets/demos/inputrecording.bin,1000,2462236,stream opened,untested
+Data/StreamingAssets/demos/mappopinputrecording.bin,1000,32324,stream opened,untested
+Data/StreamingAssets/demos/rotateinputrecording.bin,1000,53676,stream opened,untested
+Data/StreamingAssets/demos/setposinputrecording.bin,1000,71084,stream opened,untested
+Data/StreamingAssets/DLC_Icons/Adobe_DLC.png,1000,1995626,PNG header,no match
+Data/StreamingAssets/DLC_Icons/Adobe_Gate_and_Wall_DLC.png,1000,2891592,PNG header,no match
+Data/StreamingAssets/DLC_Icons/Brick_DLC.png,1000,2937807,PNG header,no match
+Data/StreamingAssets/DLC_Icons/Brutalist_DLC.png,1000,1968615,PNG header,no match
+Data/StreamingAssets/DLC_Icons/Frontiersman_DLC.png,1000,1613256,PNG header,no match
+Data/StreamingAssets/DLC_Icons/Garage_Door_Blue_DLC.png,1000,916022,PNG header,no match
+Data/StreamingAssets/DLC_Icons/Garage_Door_Green_DLC.png,1000,918121,PNG header,no match
+Data/StreamingAssets/DLC_Icons/Garage_Door_Red_DLC.png,1000,900572,PNG header,no match
+Data/StreamingAssets/DLC_Icons/Gesture_DLC.png,1000,782251,PNG header,no match
+Data/StreamingAssets/DLC_Icons/L96_DLC.png,1000,465862,PNG header,no match
+Data/StreamingAssets/DLC_Icons/Legacy_Wood_DLC.png,1000,2413365,PNG header,no match
+Data/StreamingAssets/DLC_Icons/Shipping_Container_DLC.png,1000,2695888,PNG header,no match
+Data/StreamingAssets/DLC_Icons/Tech_Noir_Skin_DLC.png,1000,816770,PNG header,no match
+Data/StreamingAssets/DLC_Icons/Wallpaper_DLC.png,1000,1537641,PNG header,no match
+Data/StreamingAssets/EventsVideo/elf.mp4,1000,4256292,MP4 ftyp,no match
+Data/StreamingAssets/EventsVideo/frozen.mp4,1000,4477161,MP4 ftyp,no match
+Data/StreamingAssets/EventsVideo/jolly.mp4,1000,4195089,MP4 ftyp,no match
+Data/StreamingAssets/EventsVideo/pumpkin.mp4,1000,4223379,MP4 ftyp,no match
+Data/StreamingAssets/EventsVideo/revenant.mp4,1000,4064547,MP4 ftyp,no match
+Data/StreamingAssets/EventsVideo/shinobi.mp4,1000,4298826,MP4 ftyp,no match
+Data/StreamingAssets/LoadingScreens/LoadingScreen_FishingVillage.png,1000,2737697,PNG header,no match
+Data/StreamingAssets/LoadingScreens/LoadingScreen_LightHouse.png,1000,2585025,PNG header,no match
+Data/StreamingAssets/LoadingScreens/LoadingScreen_RoadSign.png,1000,2750658,PNG header,no match
+Data/StreamingAssets/LoadingScreens/LoadingScreen_Satellite_Disk.png,1000,2889148,PNG header,no match
+Data/StreamingAssets/LoadingScreens/LoadingScreen_Vehicle1.png,1000,3647596,PNG header,no match
+Data/StreamingAssets/LoadingScreens/LoadingScreen_Vehicle2.png,1000,4432398,PNG header,no match
+Data/StreamingAssets/LoadingScreens/LoadingScreen_Vehicle3.png,1000,6524722,PNG header,no match
+Data/StreamingAssets/LoadingScreens/LoadingScreen_WatchTower.png,1000,3216700,PNG header,no match
+Data/StreamingAssets/LoadingScreens/Adverts/Loading Screen Advert_Frozen.png,1000,2025005,PNG header,no match
+Data/StreamingAssets/LoadingScreens/Adverts/Loading Screen Advert_Revenant.png,1000,1955170,PNG header,no match
+Data/StreamingAssets/LoadingScreens/Adverts/Loading Screen Advert_Shinobi.png,1000,1573079,PNG header,no match
+Data/StreamingAssets/LoadingScreens/Archived_LoadingScreen/LoadingScreen_Dome.png,1000,3304624,PNG header,no match
+Data/StreamingAssets/LoadingScreens/Archived_LoadingScreen/LoadingScreen_Forest.png,1000,3243310,PNG header,no match
+Data/StreamingAssets/LoadingScreens/Archived_LoadingScreen/LoadingScreen_HabourDock.png,1000,3021487,PNG header,no match
+Data/StreamingAssets/LoadingScreens/Archived_LoadingScreen/LoadingScreen_SnowyHill.png,1000,2881402,PNG header,no match
+Data/StreamingAssets/LoadingScreens/Archived_LoadingScreen/LoadingScreenLaunchSite2.png,1000,3406756,PNG header,no match
+Data/StreamingAssets/MenuVideo/MenuVideo_AirWolf.mp4,1000,100806850,MP4 ftyp,no match
+Data/StreamingAssets/MenuVideo/MenuVideo_Dome.mp4,1000,58576876,MP4 ftyp,no match
+Data/StreamingAssets/MenuVideo/MenuVideo_Junkyard1.mp4,1000,97888647,MP4 ftyp,no match
+Data/StreamingAssets/MenuVideo/MenuVideo_Junkyard2.mp4,1000,106355450,MP4 ftyp,no match
+Data/StreamingAssets/MenuVideo/MenuVideo_Motobike1.mp4,1000,128891512,MP4 ftyp,no match
