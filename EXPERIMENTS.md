@@ -70,3 +70,9 @@ No catalog entry could be assigned to a named file. The scan covered all 679,936
 | File-page hashes | SHA-256 of all 4,156,668 file-relative 4 KiB pages, compared to every aligned 32-byte slot in the catalog's PE section. Short final pages were tested both at their true length and zero-padded to 4 KiB. | 0 |
 
 The unnamed PE section contains 21,120 aligned 32-byte slots, of which 20,831 contain at least one nonzero byte. The split into slots was a search assumption. The catalog's record semantics remain unresolved. For encrypted streams such as `Rust.exe`, the content tests covered only the bytes available in the image. A catalog computed from plaintext or a loaded executable would require a different comparison. [Results for every path](reports/1.7.12.0/rust-catalog-matches.csv)
+
+#### Does the catalog hash the readable executable?
+
+Microsoft documents that Xbox Code Integrity scans and signs the input binaries and updates their PE headers before MakePkg writes them into the package. This supports the hypothesis that a catalog entry could depend on executable bytes available during packaging. The guide leaves the byte ranges, hash calculation, and record layout unspecified. [Microsoft GDK binary signing](https://learn.microsoft.com/en-us/gaming/gdk/docs/features/common/packaging/title-packaging-streaming-install-testing?view=gdk-2510#binary-signing)
+
+For `Rust.exe` specifically, the whole-file digests and all 8,623 page digests from the stored stream produced zero matches under the comparisons above. Those results cannot distinguish a digest of selected plaintext bytes from another untested calculation. A build-time record from Double Eleven that identifies the input and catalog entry, or a reproducible match using the exact packaged plaintext and a known hashing rule, would settle that question for build `1.7.12.0`.
