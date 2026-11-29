@@ -1,0 +1,1369 @@
+{
+  "userData": [
+    {
+      "name": "appxmanifest.xml"
+    },
+    {
+      "name": "microsoft_gameconfig.bin"
+    },
+    {
+      "name": "MicrosoftGame.config"
+    },
+    {
+      "name": "Summary.json"
+    },
+    {
+      "name": "Metadata.json"
+    },
+    {
+      "name": "SegmentMetadata.bin"
+    }
+  ],
+  "files": [
+    {
+      "chunk": "REG",
+      "name": "microsoft_gameconfig.bin",
+      "installSize": {
+        "bytes": 8192
+      }
+    },
+    {
+      "chunk": "REG",
+      "name": "default480x480.png",
+      "installSize": {
+        "bytes": 229376
+      }
+    },
+    {
+      "chunk": "REG",
+      "name": "MicrosoftGame.Config",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "REG",
+      "name": "SplashScreenImage.png",
+      "installSize": {
+        "bytes": 983040
+      }
+    },
+    {
+      "chunk": "REG",
+      "name": "Square150x150Logo.png",
+      "installSize": {
+        "bytes": 28672
+      }
+    },
+    {
+      "chunk": "REG",
+      "name": "Square44x44Logo.png",
+      "installSize": {
+        "bytes": 8192
+      }
+    },
+    {
+      "chunk": "REG",
+      "name": "StoreLogo.png",
+      "installSize": {
+        "bytes": 16384
+      }
+    },
+    {
+      "chunk": "REG",
+      "name": "layout_515d428f-bbfb-4336-b045-f18b27c7535f_xs.xml",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "REG",
+      "name": "appxmanifest.xml",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "REG",
+      "name": "Catalog000.bin",
+      "installSize": {
+        "bytes": 679936
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "baselib.dll",
+      "installSize": {
+        "bytes": 86016
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "concrt140.dll",
+      "installSize": {
+        "bytes": 303104
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "GameChat2.dll",
+      "installSize": {
+        "bytes": 1290240
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "libHttpClient.GDK.dll",
+      "installSize": {
+        "bytes": 245760
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "msvcp140.dll",
+      "installSize": {
+        "bytes": 548864
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "msvcp140_1.dll",
+      "installSize": {
+        "bytes": 28672
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "msvcp140_2.dll",
+      "installSize": {
+        "bytes": 270336
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "msvcp140_codecvt_ids.dll",
+      "installSize": {
+        "bytes": 24576
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Rust.exe",
+      "installSize": {
+        "bytes": 35319808
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "vccorlib140.dll",
+      "installSize": {
+        "bytes": 344064
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "vcruntime140.dll",
+      "installSize": {
+        "bytes": 114688
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "vcruntime140_1.dll",
+      "installSize": {
+        "bytes": 40960
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "XCurl.dll",
+      "installSize": {
+        "bytes": 200704
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\boot.config",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\globalgamemanagers",
+      "installSize": {
+        "bytes": 442368
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\globalgamemanagers.assets",
+      "installSize": {
+        "bytes": 51138560
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\globalgamemanagers.assets.resS",
+      "installSize": {
+        "bytes": 17682432
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\level0",
+      "installSize": {
+        "bytes": 24576
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\nativePlugins.txt",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\resources.assets",
+      "installSize": {
+        "bytes": 49635328
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\resources.assets.resS",
+      "installSize": {
+        "bytes": 37916672
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\resources.resource",
+      "installSize": {
+        "bytes": 319488
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\RuntimeInitializeOnLoads.json",
+      "installSize": {
+        "bytes": 8192
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\ScriptingAssemblies.json",
+      "installSize": {
+        "bytes": 8192
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\sharedassets0.assets",
+      "installSize": {
+        "bytes": 520192
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\sharedassets0.assets.resS",
+      "installSize": {
+        "bytes": 3248128
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\Native\\concrt140.dll",
+      "installSize": {
+        "bytes": 303104
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\Native\\GameAssembly.dll",
+      "installSize": {
+        "bytes": 77209600
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\Native\\msvcp140.dll",
+      "installSize": {
+        "bytes": 548864
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\Native\\msvcp140_1.dll",
+      "installSize": {
+        "bytes": 28672
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\Native\\msvcp140_2.dll",
+      "installSize": {
+        "bytes": 270336
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\Native\\msvcp140_atomic_wait.dll",
+      "installSize": {
+        "bytes": 40960
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\Native\\msvcp140_codecvt_ids.dll",
+      "installSize": {
+        "bytes": 24576
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\Native\\vccorlib140.dll",
+      "installSize": {
+        "bytes": 344064
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\Native\\vcruntime140.dll",
+      "installSize": {
+        "bytes": 114688
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\Native\\vcruntime140_1.dll",
+      "installSize": {
+        "bytes": 40960
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\Native\\vcruntime140_threads.dll",
+      "installSize": {
+        "bytes": 32768
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\Native\\Data\\Metadata\\global-metadata.dat",
+      "installSize": {
+        "bytes": 20475904
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\Native\\Data\\Resources\\mscorlib.dll-resources.dat",
+      "installSize": {
+        "bytes": 339968
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\Native\\Data\\Resources\\Sentry.System.Buffers.dll-resources.dat",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\Native\\Data\\Resources\\Sentry.System.Collections.Immutable.dll-resources.dat",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\Native\\Data\\Resources\\Sentry.System.Memory.dll-resources.dat",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\Native\\Data\\Resources\\Sentry.System.Numerics.Vectors.dll-resources.dat",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\Native\\Data\\Resources\\Sentry.System.Reflection.Metadata.dll-resources.dat",
+      "installSize": {
+        "bytes": 12288
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\Native\\Data\\Resources\\Sentry.System.Text.Encodings.Web.dll-resources.dat",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\Native\\Data\\Resources\\Sentry.System.Text.Json.dll-resources.dat",
+      "installSize": {
+        "bytes": 24576
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\Native\\Data\\Resources\\System.Data.dll-resources.dat",
+      "installSize": {
+        "bytes": 94208
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\Native\\Data\\Resources\\System.Drawing.dll-resources.dat",
+      "installSize": {
+        "bytes": 28672
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\Plugins\\CrossVoice.dll",
+      "installSize": {
+        "bytes": 516096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\Plugins\\D11Logger.dll",
+      "installSize": {
+        "bytes": 135168
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\Plugins\\DTLS.dll",
+      "installSize": {
+        "bytes": 2662400
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\Plugins\\flzma2.dll",
+      "installSize": {
+        "bytes": 110592
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\Plugins\\haptic_audio.dll",
+      "installSize": {
+        "bytes": 49152
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\Plugins\\lib_burst_generated.dll",
+      "installSize": {
+        "bytes": 462848
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\Plugins\\libDTLS.so",
+      "installSize": {
+        "bytes": 13135872
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\Plugins\\libflif_dec.dll",
+      "installSize": {
+        "bytes": 909312
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\Plugins\\PS5AudioSpatializer.dll",
+      "installSize": {
+        "bytes": 102400
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\Plugins\\RustNative.dll",
+      "installSize": {
+        "bytes": 323584
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\Plugins\\VertexColorGenToolsForFBX.dll",
+      "installSize": {
+        "bytes": 20480
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\Resources\\unity default resources",
+      "installSize": {
+        "bytes": 1019904
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\Resources\\unity_builtin_extra",
+      "installSize": {
+        "bytes": 10207232
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\LZ4.txt",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\Protobuf.txt",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\SaveIcon.png",
+      "installSize": {
+        "bytes": 16384
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\AdvertVideos\\ShippingSkins.mp4",
+      "installSize": {
+        "bytes": 29851648
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\Bundles\\bundles",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\Bundles\\bundles.manifest",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\Bundles\\uicontent",
+      "installSize": {
+        "bytes": 184913920
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\Bundles\\uicontent.manifest",
+      "installSize": {
+        "bytes": 282624
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\Bundles\\events\\easter",
+      "installSize": {
+        "bytes": 22495232
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\Bundles\\events\\easter.manifest",
+      "installSize": {
+        "bytes": 24576
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\Bundles\\events\\halloween",
+      "installSize": {
+        "bytes": 112168960
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\Bundles\\events\\halloween.manifest",
+      "installSize": {
+        "bytes": 73728
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\Bundles\\events\\halloweenportal",
+      "installSize": {
+        "bytes": 144609280
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\Bundles\\events\\halloweenportal.manifest",
+      "installSize": {
+        "bytes": 40960
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\Bundles\\events\\portals",
+      "installSize": {
+        "bytes": 241152000
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\Bundles\\events\\portals.manifest",
+      "installSize": {
+        "bytes": 16384
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\Bundles\\events\\xmas",
+      "installSize": {
+        "bytes": 187625472
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\Bundles\\events\\xmas.manifest",
+      "installSize": {
+        "bytes": 61440
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\Bundles\\events\\xmasportal",
+      "installSize": {
+        "bytes": 39993344
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\Bundles\\events\\xmasportal.manifest",
+      "installSize": {
+        "bytes": 16384
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\Bundles\\maps\\maps.bundle",
+      "installSize": {
+        "bytes": 41091072
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\Bundles\\maps\\maps.bundle.manifest",
+      "installSize": {
+        "bytes": 61440
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\Bundles\\maps\\preview.bundle",
+      "installSize": {
+        "bytes": 21274624
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\Bundles\\maps\\preview.bundle.manifest",
+      "installSize": {
+        "bytes": 8192
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\Bundles\\shared\\content.bundle",
+      "installSize": {
+        "bytes": 10128912384
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\Bundles\\shared\\content.bundle.manifest",
+      "installSize": {
+        "bytes": 667648
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\Bundles\\shared\\sound.bundle",
+      "installSize": {
+        "bytes": 47370240
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\Bundles\\shared\\sound.bundle.manifest",
+      "installSize": {
+        "bytes": 16384
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\Bundles\\shared\\startup.bundle",
+      "installSize": {
+        "bytes": 2895872
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\Bundles\\shared\\startup.bundle.manifest",
+      "installSize": {
+        "bytes": 8192
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\Bundles\\warmup\\warmup.bundle",
+      "installSize": {
+        "bytes": 4893347840
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\Bundles\\warmup\\warmup.bundle.manifest",
+      "installSize": {
+        "bytes": 1363968
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\audiosettings_default.cfg",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\controlsettings_default.cfg",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\displaysettings_default.cfg",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\gamesettings_default.cfg",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\graphicsettings_default.cfg",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\ai\\animal",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\ai\\animal.bear",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\ai\\animal.polarbear",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\ai\\animal.wolf",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\ai\\bandit.guard",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\ai\\gingerbread",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\ai\\gingerbread_melee",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\ai\\heavy.scientist.oilrig",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\ai\\pet.assist",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\ai\\pet.combat",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\ai\\pet.follow",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\ai\\pet.guard",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\ai\\pet.idle",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\ai\\pet.movetopoint",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\ai\\scarecrow",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\ai\\scarecrow.dungeon.noroam",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\ai\\scientist.bradleyapc",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\ai\\scientist.cargoship",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\ai\\scientist.cargoship.turret",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\ai\\scientist.ch47.gunner",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\ai\\scientist.excavator",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\ai\\scientist.junkpile",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\ai\\scientist.mt",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\ai\\scientist.patrol",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\ai\\scientist.peacekeeper",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\ai\\scientist.roam",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\ai\\scientist.spawn.movetovector3",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\ai\\scientist.stationary.bradleyapc",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\ai\\shark",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\banneditems\\tier1.cfg",
+      "installSize": {
+        "bytes": 8192
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\banneditems\\tier2.cfg",
+      "installSize": {
+        "bytes": 8192
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\banneditems\\tier3.cfg",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\monumentspawns\\cargoship_recycler.cfg",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\monumentspawns\\dome_recycler.cfg",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\monumentspawns\\fishing_village_large_recycler.cfg",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\monumentspawns\\fishing_village_small_recycler.cfg",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\monumentspawns\\oilrig_large_recycler.cfg",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\monumentspawns\\oilrig_small_recycler.cfg",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\cfg\\monumentspawns\\stables_recycler.cfg",
+      "installSize": {
+        "bytes": 4096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\demos\\inputrecording.bin",
+      "installSize": {
+        "bytes": 2465792
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\demos\\mappopinputrecording.bin",
+      "installSize": {
+        "bytes": 32768
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\demos\\rotateinputrecording.bin",
+      "installSize": {
+        "bytes": 57344
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\demos\\setposinputrecording.bin",
+      "installSize": {
+        "bytes": 73728
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\DLC_Icons\\Adobe_DLC.png",
+      "installSize": {
+        "bytes": 1998848
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\DLC_Icons\\Adobe_Gate_and_Wall_DLC.png",
+      "installSize": {
+        "bytes": 2891776
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\DLC_Icons\\Brick_DLC.png",
+      "installSize": {
+        "bytes": 2940928
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\DLC_Icons\\Brutalist_DLC.png",
+      "installSize": {
+        "bytes": 1970176
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\DLC_Icons\\Frontiersman_DLC.png",
+      "installSize": {
+        "bytes": 1613824
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\DLC_Icons\\Garage_Door_Blue_DLC.png",
+      "installSize": {
+        "bytes": 917504
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\DLC_Icons\\Garage_Door_Green_DLC.png",
+      "installSize": {
+        "bytes": 921600
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\DLC_Icons\\Garage_Door_Red_DLC.png",
+      "installSize": {
+        "bytes": 901120
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\DLC_Icons\\Gesture_DLC.png",
+      "installSize": {
+        "bytes": 782336
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\DLC_Icons\\L96_DLC.png",
+      "installSize": {
+        "bytes": 466944
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\DLC_Icons\\Legacy_Wood_DLC.png",
+      "installSize": {
+        "bytes": 2416640
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\DLC_Icons\\Shipping_Container_DLC.png",
+      "installSize": {
+        "bytes": 2699264
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\DLC_Icons\\Tech_Noir_Skin_DLC.png",
+      "installSize": {
+        "bytes": 819200
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\DLC_Icons\\Wallpaper_DLC.png",
+      "installSize": {
+        "bytes": 1540096
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\EventsVideo\\elf.mp4",
+      "installSize": {
+        "bytes": 4259840
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\EventsVideo\\frozen.mp4",
+      "installSize": {
+        "bytes": 4481024
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\EventsVideo\\jolly.mp4",
+      "installSize": {
+        "bytes": 4198400
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\EventsVideo\\pumpkin.mp4",
+      "installSize": {
+        "bytes": 4227072
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\EventsVideo\\revenant.mp4",
+      "installSize": {
+        "bytes": 4067328
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\EventsVideo\\shinobi.mp4",
+      "installSize": {
+        "bytes": 4300800
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\LoadingScreens\\LoadingScreen_FishingVillage.png",
+      "installSize": {
+        "bytes": 2740224
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\LoadingScreens\\LoadingScreen_LightHouse.png",
+      "installSize": {
+        "bytes": 2588672
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\LoadingScreens\\LoadingScreen_RoadSign.png",
+      "installSize": {
+        "bytes": 2752512
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\LoadingScreens\\LoadingScreen_Satellite_Disk.png",
+      "installSize": {
+        "bytes": 2891776
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\LoadingScreens\\LoadingScreen_Vehicle1.png",
+      "installSize": {
+        "bytes": 3649536
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\LoadingScreens\\LoadingScreen_Vehicle2.png",
+      "installSize": {
+        "bytes": 4435968
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\LoadingScreens\\LoadingScreen_Vehicle3.png",
+      "installSize": {
+        "bytes": 6524928
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\LoadingScreens\\LoadingScreen_WatchTower.png",
+      "installSize": {
+        "bytes": 3219456
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\LoadingScreens\\Adverts\\Loading Screen Advert_Frozen.png",
+      "installSize": {
+        "bytes": 2027520
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\LoadingScreens\\Adverts\\Loading Screen Advert_Revenant.png",
+      "installSize": {
+        "bytes": 1957888
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\LoadingScreens\\Adverts\\Loading Screen Advert_Shinobi.png",
+      "installSize": {
+        "bytes": 1576960
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\LoadingScreens\\Archived_LoadingScreen\\LoadingScreen_Dome.png",
+      "installSize": {
+        "bytes": 3305472
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\LoadingScreens\\Archived_LoadingScreen\\LoadingScreen_Forest.png",
+      "installSize": {
+        "bytes": 3244032
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\LoadingScreens\\Archived_LoadingScreen\\LoadingScreen_HabourDock.png",
+      "installSize": {
+        "bytes": 3022848
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\LoadingScreens\\Archived_LoadingScreen\\LoadingScreen_SnowyHill.png",
+      "installSize": {
+        "bytes": 2883584
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\LoadingScreens\\Archived_LoadingScreen\\LoadingScreenLaunchSite2.png",
+      "installSize": {
+        "bytes": 3407872
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\MenuVideo\\MenuVideo_AirWolf.mp4",
+      "installSize": {
+        "bytes": 100810752
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\MenuVideo\\MenuVideo_Dome.mp4",
+      "installSize": {
+        "bytes": 58576896
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\MenuVideo\\MenuVideo_Junkyard1.mp4",
+      "installSize": {
+        "bytes": 97890304
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\MenuVideo\\MenuVideo_Junkyard2.mp4",
+      "installSize": {
+        "bytes": 106356736
+      }
+    },
+    {
+      "chunk": "1000",
+      "name": "Data\\StreamingAssets\\MenuVideo\\MenuVideo_Motobike1.mp4",
+      "installSize": {
+        "bytes": 128917504
+      }
+    }
+  ],
+  "unknownFileNameCount": 0
+}

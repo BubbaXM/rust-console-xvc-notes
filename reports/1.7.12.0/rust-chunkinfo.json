@@ -1,0 +1,83 @@
+{
+  "chunks": [
+    {
+      "id": 1073741827,
+      "idHex": "0x40000003",
+      "isPresent": true,
+      "installSize": {
+        "bytes": 1966080
+      },
+      "downloadSize": {
+        "bytes": 1966080
+      },
+      "onDemand": false,
+      "includedByFeatures": [],
+      "includedByRecipes": []
+    },
+    {
+      "id": 1000,
+      "idHex": "0x3E8",
+      "isPresent": true,
+      "installSize": {
+        "bytes": 17023770624
+      },
+      "downloadSize": {
+        "bytes": 17023770624
+      },
+      "onDemand": false,
+      "includedByFeatures": [],
+      "includedByRecipes": []
+    }
+  ],
+  "summary": {
+    "totalSize": {
+      "bytes": 17025736704
+    },
+    "tagged": {
+      "bytes": 0,
+      "percent": 0
+    },
+    "untagged": {
+      "bytes": 17025736704,
+      "percent": 100
+    },
+    "devices": {
+      "untagged": {
+        "bytes": 17025736704,
+        "percent": 100
+      },
+      "values": []
+    },
+    "languages": {
+      "untagged": {
+        "bytes": 17025736704,
+        "percent": 100
+      },
+      "values": []
+    },
+    "onDemand": {
+      "no": {
+        "bytes": 17025736704,
+        "percent": 100
+      },
+      "yes": {
+        "bytes": 0,
+        "percent": 0
+      }
+    },
+    "features": {
+      "untagged": {
+        "bytes": 17025736704,
+        "percent": 100
+      },
+      "values": []
+    },
+    "recipes": {
+      "untagged": {
+        "bytes": 17025736704,
+        "percent": 100
+      },
+      "values": []
+    }
+  }
+}

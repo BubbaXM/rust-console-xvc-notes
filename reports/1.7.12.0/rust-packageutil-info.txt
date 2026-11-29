@@ -1,0 +1,13 @@
+packageutil version 2610.410.23000.0
+
+
+ProductID:           564a5039-344a-3057-c046-303331482000
+Content ID:          515d428f-bbfb-4336-b045-f18b27c7535f
+BuildID:             e2289996-ce1b-4e4f-8ebd-c3df99ea6691
+GameOS Guid:         c742d6cc-c0dd-42da-b433-c57fcb6f84d2
+Game OS Version:     0xa000065f40752 (10.0.26100.1874)
+Package Version:     0x10007000c0000 (1.7.12.0)
+Package Type:        Scarlett Family Game Core
+Encryption Key Id:   9cf8821e-d517-a03c-4577-2ef0f053a34a
+Update Type:         Sub-File Content Update (/updcompat 3 /priorpackage)
+Sub-File Entries:    960

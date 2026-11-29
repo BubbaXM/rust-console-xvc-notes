@@ -1,0 +1,219 @@
+﻿Rust Console Edition 1.7.12.0
+
+├── Data/
+│   ├── Native/
+│   │   ├── Data/
+│   │   │   ├── Metadata/
+│   │   │   │   └── global-metadata.dat
+│   │   │   └── Resources/
+│   │   │       ├── mscorlib.dll-resources.dat
+│   │   │       ├── Sentry.System.Buffers.dll-resources.dat
+│   │   │       ├── Sentry.System.Collections.Immutable.dll-resources.dat
+│   │   │       ├── Sentry.System.Memory.dll-resources.dat
+│   │   │       ├── Sentry.System.Numerics.Vectors.dll-resources.dat
+│   │   │       ├── Sentry.System.Reflection.Metadata.dll-resources.dat
+│   │   │       ├── Sentry.System.Text.Encodings.Web.dll-resources.dat
+│   │   │       ├── Sentry.System.Text.Json.dll-resources.dat
+│   │   │       ├── System.Data.dll-resources.dat
+│   │   │       └── System.Drawing.dll-resources.dat
+│   │   ├── concrt140.dll
+│   │   ├── GameAssembly.dll
+│   │   ├── msvcp140.dll
+│   │   ├── msvcp140_1.dll
+│   │   ├── msvcp140_2.dll
+│   │   ├── msvcp140_atomic_wait.dll
+│   │   ├── msvcp140_codecvt_ids.dll
+│   │   ├── vccorlib140.dll
+│   │   ├── vcruntime140.dll
+│   │   ├── vcruntime140_1.dll
+│   │   └── vcruntime140_threads.dll
+│   ├── Plugins/
+│   │   ├── CrossVoice.dll
+│   │   ├── D11Logger.dll
+│   │   ├── DTLS.dll
+│   │   ├── flzma2.dll
+│   │   ├── haptic_audio.dll
+│   │   ├── lib_burst_generated.dll
+│   │   ├── libDTLS.so
+│   │   ├── libflif_dec.dll
+│   │   ├── PS5AudioSpatializer.dll
+│   │   ├── RustNative.dll
+│   │   └── VertexColorGenToolsForFBX.dll
+│   ├── Resources/
+│   │   ├── unity default resources
+│   │   └── unity_builtin_extra
+│   ├── StreamingAssets/
+│   │   ├── AdvertVideos/
+│   │   │   └── ShippingSkins.mp4
+│   │   ├── Bundles/
+│   │   │   ├── events/
+│   │   │   │   ├── easter
+│   │   │   │   ├── easter.manifest
+│   │   │   │   ├── halloween
+│   │   │   │   ├── halloween.manifest
+│   │   │   │   ├── halloweenportal
+│   │   │   │   ├── halloweenportal.manifest
+│   │   │   │   ├── portals
+│   │   │   │   ├── portals.manifest
+│   │   │   │   ├── xmas
+│   │   │   │   ├── xmas.manifest
+│   │   │   │   ├── xmasportal
+│   │   │   │   └── xmasportal.manifest
+│   │   │   ├── maps/
+│   │   │   │   ├── maps.bundle
+│   │   │   │   ├── maps.bundle.manifest
+│   │   │   │   ├── preview.bundle
+│   │   │   │   └── preview.bundle.manifest
+│   │   │   ├── shared/
+│   │   │   │   ├── content.bundle
+│   │   │   │   ├── content.bundle.manifest
+│   │   │   │   ├── sound.bundle
+│   │   │   │   ├── sound.bundle.manifest
+│   │   │   │   ├── startup.bundle
+│   │   │   │   └── startup.bundle.manifest
+│   │   │   ├── warmup/
+│   │   │   │   ├── warmup.bundle
+│   │   │   │   └── warmup.bundle.manifest
+│   │   │   ├── bundles
+│   │   │   ├── bundles.manifest
+│   │   │   ├── uicontent
+│   │   │   └── uicontent.manifest
+│   │   ├── cfg/
+│   │   │   ├── ai/
+│   │   │   │   ├── animal
+│   │   │   │   ├── animal.bear
+│   │   │   │   ├── animal.polarbear
+│   │   │   │   ├── animal.wolf
+│   │   │   │   ├── bandit.guard
+│   │   │   │   ├── gingerbread
+│   │   │   │   ├── gingerbread_melee
+│   │   │   │   ├── heavy.scientist.oilrig
+│   │   │   │   ├── pet.assist
+│   │   │   │   ├── pet.combat
+│   │   │   │   ├── pet.follow
+│   │   │   │   ├── pet.guard
+│   │   │   │   ├── pet.idle
+│   │   │   │   ├── pet.movetopoint
+│   │   │   │   ├── scarecrow
+│   │   │   │   ├── scarecrow.dungeon.noroam
+│   │   │   │   ├── scientist.bradleyapc
+│   │   │   │   ├── scientist.cargoship
+│   │   │   │   ├── scientist.cargoship.turret
+│   │   │   │   ├── scientist.ch47.gunner
+│   │   │   │   ├── scientist.excavator
+│   │   │   │   ├── scientist.junkpile
+│   │   │   │   ├── scientist.mt
+│   │   │   │   ├── scientist.patrol
+│   │   │   │   ├── scientist.peacekeeper
+│   │   │   │   ├── scientist.roam
+│   │   │   │   ├── scientist.spawn.movetovector3
+│   │   │   │   ├── scientist.stationary.bradleyapc
+│   │   │   │   └── shark
+│   │   │   ├── banneditems/
+│   │   │   │   ├── tier1.cfg
+│   │   │   │   ├── tier2.cfg
+│   │   │   │   └── tier3.cfg
+│   │   │   ├── monumentspawns/
+│   │   │   │   ├── cargoship_recycler.cfg
+│   │   │   │   ├── dome_recycler.cfg
+│   │   │   │   ├── fishing_village_large_recycler.cfg
+│   │   │   │   ├── fishing_village_small_recycler.cfg
+│   │   │   │   ├── oilrig_large_recycler.cfg
+│   │   │   │   ├── oilrig_small_recycler.cfg
+│   │   │   │   └── stables_recycler.cfg
+│   │   │   ├── audiosettings_default.cfg
+│   │   │   ├── controlsettings_default.cfg
+│   │   │   ├── displaysettings_default.cfg
+│   │   │   ├── gamesettings_default.cfg
+│   │   │   └── graphicsettings_default.cfg
+│   │   ├── demos/
+│   │   │   ├── inputrecording.bin
+│   │   │   ├── mappopinputrecording.bin
+│   │   │   ├── rotateinputrecording.bin
+│   │   │   └── setposinputrecording.bin
+│   │   ├── DLC_Icons/
+│   │   │   ├── Adobe_DLC.png
+│   │   │   ├── Adobe_Gate_and_Wall_DLC.png
+│   │   │   ├── Brick_DLC.png
+│   │   │   ├── Brutalist_DLC.png
+│   │   │   ├── Frontiersman_DLC.png
+│   │   │   ├── Garage_Door_Blue_DLC.png
+│   │   │   ├── Garage_Door_Green_DLC.png
+│   │   │   ├── Garage_Door_Red_DLC.png
+│   │   │   ├── Gesture_DLC.png
+│   │   │   ├── L96_DLC.png
+│   │   │   ├── Legacy_Wood_DLC.png
+│   │   │   ├── Shipping_Container_DLC.png
+│   │   │   ├── Tech_Noir_Skin_DLC.png
+│   │   │   └── Wallpaper_DLC.png
+│   │   ├── EventsVideo/
+│   │   │   ├── elf.mp4
+│   │   │   ├── frozen.mp4
+│   │   │   ├── jolly.mp4
+│   │   │   ├── pumpkin.mp4
+│   │   │   ├── revenant.mp4
+│   │   │   └── shinobi.mp4
+│   │   ├── LoadingScreens/
+│   │   │   ├── Adverts/
+│   │   │   │   ├── Loading Screen Advert_Frozen.png
+│   │   │   │   ├── Loading Screen Advert_Revenant.png
+│   │   │   │   └── Loading Screen Advert_Shinobi.png
+│   │   │   ├── Archived_LoadingScreen/
+│   │   │   │   ├── LoadingScreen_Dome.png
+│   │   │   │   ├── LoadingScreen_Forest.png
+│   │   │   │   ├── LoadingScreen_HabourDock.png
+│   │   │   │   ├── LoadingScreen_SnowyHill.png
+│   │   │   │   └── LoadingScreenLaunchSite2.png
+│   │   │   ├── LoadingScreen_FishingVillage.png
+│   │   │   ├── LoadingScreen_LightHouse.png
+│   │   │   ├── LoadingScreen_RoadSign.png
+│   │   │   ├── LoadingScreen_Satellite_Disk.png
+│   │   │   ├── LoadingScreen_Vehicle1.png
+│   │   │   ├── LoadingScreen_Vehicle2.png
+│   │   │   ├── LoadingScreen_Vehicle3.png
+│   │   │   └── LoadingScreen_WatchTower.png
+│   │   ├── MenuVideo/
+│   │   │   ├── MenuVideo_AirWolf.mp4
+│   │   │   ├── MenuVideo_Dome.mp4
+│   │   │   ├── MenuVideo_Junkyard1.mp4
+│   │   │   ├── MenuVideo_Junkyard2.mp4
+│   │   │   └── MenuVideo_Motobike1.mp4
+│   │   ├── LZ4.txt
+│   │   ├── Protobuf.txt
+│   │   └── SaveIcon.png
+│   ├── boot.config
+│   ├── globalgamemanagers
+│   ├── globalgamemanagers.assets
+│   ├── globalgamemanagers.assets.resS
+│   ├── level0
+│   ├── nativePlugins.txt
+│   ├── resources.assets
+│   ├── resources.assets.resS
+│   ├── resources.resource
+│   ├── RuntimeInitializeOnLoads.json
+│   ├── ScriptingAssemblies.json
+│   ├── sharedassets0.assets
+│   └── sharedassets0.assets.resS
+├── appxmanifest.xml
+├── baselib.dll
+├── Catalog000.bin
+├── concrt140.dll
+├── default480x480.png
+├── GameChat2.dll
+├── layout_515d428f-bbfb-4336-b045-f18b27c7535f_xs.xml
+├── libHttpClient.GDK.dll
+├── microsoft_gameconfig.bin
+├── MicrosoftGame.Config
+├── msvcp140.dll
+├── msvcp140_1.dll
+├── msvcp140_2.dll
+├── msvcp140_codecvt_ids.dll
+├── Rust.exe
+├── SplashScreenImage.png
+├── Square150x150Logo.png
+├── Square44x44Logo.png
+├── StoreLogo.png
+├── vccorlib140.dll
+├── vcruntime140.dll
+├── vcruntime140_1.dll
+└── XCurl.dll

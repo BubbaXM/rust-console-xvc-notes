@@ -1,0 +1,30 @@
+# Rust Console Edition XVC notes
+
+An investigation into what Windows can read from the Xbox Series X|S retail package for Rust Console Edition. The first package examined is version `1.7.12.0`.
+
+**Current result.** The package exposes a directory listing with 192 files. The embedded disk was copied byte for byte into a VHDX, and an independent NTFS reader found `Rust.exe` and `Data/Native/GameAssembly.dll` inside it. Their contents remain encrypted. Windows recognized the VHDX. Mounting it in Explorer is still unverified.
+
+[Browse the file tree](reports/1.7.12.0/rust-file-tree.txt) · [Read the experiment log](EXPERIMENTS.md)
+
+## Package identification
+
+| Field | Observed value |
+| --- | --- |
+| Package | `DoubleElevenLimited.RustGen-9_1.7.12.0_neutral__0hbmw099njyxm_xs.xvc` |
+| XVC file size | 17,476,714,496 bytes |
+| XVC SHA-256 | `aed29bf3df2c7ea01060989b193ef03998cca614dbdb0abde1fd830e89e7c7d0` |
+| Package type | Scarlett Family Game Core |
+| Build ID | `e2289996-ce1b-4e4f-8ebd-c3df99ea6691` |
+| Game OS version reported by PackageUtil | `10.0.26100.1874` |
+
+The [PackageUtil output](reports/1.7.12.0/rust-packageutil-info.txt) also records the identifier of the content key. The identifier is package metadata.
+
+## Evidence
+
+| Report | What it contains |
+| --- | --- |
+| [File tree](reports/1.7.12.0/rust-file-tree.txt) | The 192 package paths arranged by directory |
+| [File inventory](reports/1.7.12.0/rust-fileinfo.json) | PackageUtil's file names, installation sizes, and chunk assignments |
+| [Chunk inventory](reports/1.7.12.0/rust-chunkinfo.json) | The two chunks present in this XVC and their sizes |
+
+The XVC, VHDX, and game binaries stay outside this repository. The reports can be interpreted using [Microsoft's PackageUtil reference](https://learn.microsoft.com/en-us/xbox/gdk/docs/features/common/packaging/deployment/packageutil).
