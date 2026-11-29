@@ -116,3 +116,9 @@ The stored `Rust.exe` SHA-256 is `74a2fcd12bd0d56aa87f60cb02dfe23e1121c919c820b4
 A filename search in Downloads and the Codex workspace located one matching RustGen-9 XVC, its derived VHDX, and three byte-identical copies of the existing file inventory. A cross-version comparison is pending another build. On a future pair, compare paths, logical lengths, and stored SHA-256. A difference at equal length establishes that the stored bytes differ. Changes in encryption can also cause that result.
 
 As an optional control, I invoked PackageUtil's built-in comparison on the same XVC twice. It exited with code 3 because it could not load `xpfapi.dll` or a dependency. The verified per-file baseline was generated independently of that command.
+
+### 14. Export the readable files and check for project inputs
+
+The local export contains three XML files, five decoded-and-verified PNGs, and the two outer package JSON files, preserving all ten files byte for byte. Each file was checked against its previously recorded digest and parsed or decoded before export. Together they occupy 1,266,948 bytes. The export is outside this repository.
+
+Across the 192 named game files, there were zero paths under a root `Assets/` or `ProjectSettings/` directory, no Unity package manifest or lockfile at its standard path, and no filenames with the C#, C/C++, Visual Studio project, PDB, Unity scene, assembly-definition, or Unity asset-metadata extensions tested. This checks the visible inventory only. The inventory names `Rust.exe`, `GameAssembly.dll`, and `global-metadata.dat`, but none passed its earlier format check. The package cannot currently be used as a buildable Unity project. [File inventory](reports/1.7.12.0/rust-fileinfo.json) · [Format results](reports/1.7.12.0/rust-readability.csv)
