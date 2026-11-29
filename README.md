@@ -29,5 +29,6 @@ The [PackageUtil output](reports/1.7.12.0/rust-packageutil-info.txt) also record
 | [Readability results](reports/1.7.12.0/rust-readability.csv) | Format checks across all 192 paths, including three parsed XML files, five decoded PNGs, a parsed game configuration hive, and a catalog with a readable PE header and section table |
 | [Catalog comparisons](reports/1.7.12.0/rust-catalog-matches.csv) | Per-file results of matching path text, path hashes, stored-file hashes, and 4 KiB page hashes against the Xbox code catalog |
 | [Verified segment map](reports/1.7.12.0/segment-file-map.csv) | All 192 filenames, lengths, and block locations from the XVC's segment metadata, checked against the embedded NTFS volume |
+| [Stored-file SHA-256 baseline](reports/1.7.12.0/stored-file-sha256.csv) | Fingerprints of the logical bytes stored for every file in build 1.7.12.0, verified against both the original XVC and the VHDX |
 
 The XVC, VHDX, and game binaries stay outside this repository. The reports can be interpreted using [Microsoft's PackageUtil reference](https://learn.microsoft.com/en-us/xbox/gdk/docs/features/common/packaging/deployment/packageutil).

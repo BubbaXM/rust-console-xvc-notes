@@ -106,3 +106,13 @@ PackageUtil lists six user-data entries separate from the 192 game files. I read
 `SegmentMetadata.bin` is 21,128 bytes (SHA-256 `e209146274c93ae7e519599f94932885d82337fd1fa3c17f3d9bbf5cce0294be`). After its 100-byte header are 192 fixed-size 16-byte file records, a 17,188-byte UTF-16LE name table, and 192 four-byte starting block numbers. These areas account for the entire file. All 192 names and logical lengths matched the prior NTFS inventory in order. Every starting block and extent matched the NTFS allocation runs after accounting for the partition start. I also compared the first and last 64 bytes (or the whole file if shorter) of every stream against direct virtual-disk reads at the mapped offsets.
 
 For `Rust.exe`, the metadata gives virtual-disk block 2,148 (4 KiB units), byte offset 8,798,208, logical size 35,317,760 bytes, and an extent of 8,623 blocks. Each offset in the CSV is measured from the beginning of the embedded virtual disk. The per-file records describe locations and sizes. They supply no per-file digest or link to a particular `Catalog000.bin` slot. [Verified segment map for all 192 files](reports/1.7.12.0/segment-file-map.csv)
+
+### 13. Fingerprint the stored files for a future build comparison
+
+I read each file's logical length from its mapped location in the original XVC, compared every byte with the corresponding VHDX NTFS stream, and computed SHA-256 over that length. The baseline covers 192 paths and 17,025,278,939 bytes. All 192 comparisons agreed. There were 191 distinct digests. A direct comparison confirmed that `Data/StreamingAssets/cfg/ai/scientist.cargoship.turret` and `Data/StreamingAssets/cfg/ai/scientist.ch47.gunner` contain the same 84 stored bytes at separate disk locations. [Per-file baseline](reports/1.7.12.0/stored-file-sha256.csv)
+
+The stored `Rust.exe` SHA-256 is `74a2fcd12bd0d56aa87f60cb02dfe23e1121c919c820b40fad5b024061260260`. The corresponding digest for `Data/Native/GameAssembly.dll` is `24af2005768b3f4bb9fc60a9db6e578956ae19dc946319073d526471d3d323df`. Both describe the encrypted bytes present in this image.
+
+A filename search in Downloads and the Codex workspace located one matching RustGen-9 XVC, its derived VHDX, and three byte-identical copies of the existing file inventory. A cross-version comparison is pending another build. On a future pair, compare paths, logical lengths, and stored SHA-256. A difference at equal length establishes that the stored bytes differ. Changes in encryption can also cause that result.
+
+As an optional control, I invoked PackageUtil's built-in comparison on the same XVC twice. It exited with code 3 because it could not load `xpfapi.dll` or a dependency. The verified per-file baseline was generated independently of that command.
