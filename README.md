@@ -19,6 +19,8 @@ An investigation into what Windows can read from the Xbox Series X|S retail pack
 
 The [PackageUtil output](reports/1.7.12.0/rust-packageutil-info.txt) also records the identifier of the content key. The identifier is package metadata.
 
+Microsoft says the Xbox service encrypts packages for retail distribution using Microsoft-managed keys. Its documented developer file-copy workflow requires a matching development package, the key blob generated for it, and an active Xbox development kit. I found no documented retail-console or account feature for exporting the distribution key or copying the decrypted game files during play. [Distribution encryption](https://learn.microsoft.com/en-us/gaming/gdk/docs/features/common/packaging/deployment/makepkg?view=gdk-2610#remarks) · [Development package requirements](https://learn.microsoft.com/en-us/gaming/gdk/docs/features/common/packaging/overviews/packaging-getting-started-for-console?view=gdk-2604)
+
 ## Evidence
 
 | Report | What it contains |
